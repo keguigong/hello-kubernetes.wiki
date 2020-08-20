@@ -1,4 +1,4 @@
-Official documents https://kubernetes.io/zh/docs/tasks/tools/install-minikube/
+Official documents https://kubernetes.io/docs/tasks/tools/install-minikube/
 
 1. Install Minkube command line tool
 
@@ -6,10 +6,29 @@ Official documents https://kubernetes.io/zh/docs/tasks/tools/install-minikube/
 brew install minikube
 ```
 
-Check whether minikube-cli installed or not
+Check whether `minikube-cli` installed or not
 
 ```sh
 minikube status
+
+# or
+minikube version
+```
+Outputs
+
+```sh
+minikube status
+minikube
+type: Control Plane
+host: Running
+kubelet: Running
+apiserver: Running
+kubeconfig: Configured
+
+# or
+minikube version
+minikube version: v1.12.2
+commit: be7c19d391302656d27f1f213657d925c4e1cfc2
 ```
 
 2. Start Minikube and create a cluste
@@ -18,7 +37,7 @@ minikube status
 minikube start
 ```
 
-This command creates a virtual machine on your local Mac, inside the virtual machine, it pulls minikube images from remote servers, which hosted by Google and might not be reached from mainland China, you should pass your local Mac's proxy settings to your virtual machine, use command
+This command creates a virtual machine on your local Mac, inside the virtual machine, it pulls minikube images from remote servers, which hosted by Google and might not be reached from mainland China, you can pass your local Mac's proxy settings to your virtual machine
 
 ```sh
 minikube start \
@@ -27,9 +46,19 @@ minikube start \
   --docker-env no_proxy=192.168.65.0/24
 ```
 
+On your local Mac, you can set proxy in `.zshrc` or `.bashrc` files mannually
+
+```sh
+# ~/.zshrc
+
+export http_proxy="http://proxy.xxx.com:8080"
+export https_proxy="http://proxy.xxx.com:8080"
+```
+
 See more details at https://kubernetes.io/docs/setup/learning-environment/minikube/#starting-a-cluster.
 
 3. Check kubectl status
+
 Once installed, you can check your kubesctl status, including both client version and server version.
 
 ```sh
