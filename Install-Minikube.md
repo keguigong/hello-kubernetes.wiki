@@ -18,7 +18,7 @@ minikube status
 minikube start
 ```
 
-This command creates a virtual machine on your local Mac, inside the virtual machine, it pulls minikube images from remote address, which hosted by Google and might not be reached from mainland China, you should pass your local Mac's proxy settings to your virtual machine, use command
+This command creates a virtual machine on your local Mac, inside the virtual machine, it pulls minikube images from remote servers, which hosted by Google and might not be reached from mainland China, you should pass your local Mac's proxy settings to your virtual machine, use command
 
 ```sh
 minikube start \
