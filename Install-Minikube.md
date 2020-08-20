@@ -57,9 +57,9 @@ export https_proxy="http://proxy.xxx.com:8080"
 
 See more details at https://kubernetes.io/docs/setup/learning-environment/minikube/#starting-a-cluster.
 
-3. Check kubectl status
+3. Check `kubectl` status
 
-Once installed, you can check your kubesctl status, including both client version and server version.
+Once installed, you can check your `kubesctl` status, including both client version and server version.
 
 ```sh
 kubectl version
