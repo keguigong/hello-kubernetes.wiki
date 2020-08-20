@@ -59,7 +59,7 @@ See more details at https://kubernetes.io/docs/setup/learning-environment/miniku
 
 3. Check `kubectl` status
 
-Once installed, you can check your `kubesctl` status, including both client version and server version.
+Once installed, you can check your `kubectl` status, including both client version and server version.
 
 ```sh
 kubectl version
