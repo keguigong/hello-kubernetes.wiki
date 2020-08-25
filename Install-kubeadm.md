@@ -58,6 +58,9 @@ Use `--image-repository` flag when run `sudo kubeadm init` command
 # Aliyun as registry
 sudo kubeadm init --image-repository="registry.aliyuncs.com/k8sxio"
 
+# or
+sudo kubeadm init --image-registry="registry.cn-hangzhou.aliyuncs.com/google_containers"
+
 # hub.docker.com/aiotceo as registry
 sudo kubeadm init --image-repository="aiotceo"
 ```
