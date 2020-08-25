@@ -48,3 +48,9 @@ sudo usermod -aG docker $USER
 ```
 Log out and log back in so that your group membership is re-evaluated
 
+5. Start docker and start as system booted
+
+```sh
+sudo systemctl start docker
+sudo systemctl enable --now docker
+```
