@@ -50,6 +50,18 @@ gpgkey=https://mirrors.aliyun.com/kubernetes/yum/doc/yum-key.gpg https://mirrors
 EOF
 ```
 
+3. Init with sepcifying a registry
+
+Use `--image-repository` flag when run `sudo kubeadm init` command
+
+```sh
+# Aliyun as registry
+sudo kubeadm init --image-repository="registry.aliyuncs.com/k8sxio"
+
+# hub.docker.com/aiotceo as registry
+sudo kubeadm init --image-repository="aiotceo"
+```
+
 2. Init master node
 
 Check your connection with gcr.io and pull images
@@ -99,4 +111,10 @@ aiotceo/coredns                      1.7.0               bfe3a36ebd25        2 m
 k8s.gcr.io/coredns                   1.7.0               bfe3a36ebd25        2 months ago        45.2MB
 aiotceo/pause                        3.3                 0184c1613d92        3 months ago        683kB
 k8s.gcr.io/pause                     3.3                 0184c1613d92        3 months ago        683kB
+```
+
+Then run 
+
+```sh
+sudo kubeadm init
 ```
