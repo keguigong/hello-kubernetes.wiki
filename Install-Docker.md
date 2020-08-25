@@ -1,3 +1,5 @@
+Official documents https://docs.docker.com/engine/install/centos/
+
 1. Add Aliyun source
 
 ```sh
@@ -24,3 +26,25 @@ Docker use docker hub as default registry, to change default resgistry to Neteas
     "registry-mirrors": ["https://hub-mirror.c.163.com"] 
 }
 ```
+
+4. Manage Docker as a non-root user
+
+Official documents https://docs.docker.com/engine/install/linux-postinstall/
+
+By default, docker runs as root, if you don’t want to preface the docker command with sudo, create a Unix group called docker and add users to it. Check if there is a docker group in `/etc/group`
+
+```sh
+cat /etc/group | grep docker
+```
+If not, create a user group named docker
+
+```sh
+sudo groupadd docker
+```
+Then add your user to `docker` group
+
+```sh
+sudo usermod -aG docker $USER
+```
+Log out and log back in so that your group membership is re-evaluated
+
