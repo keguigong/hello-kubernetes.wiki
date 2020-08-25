@@ -3,6 +3,7 @@
 
 ## Tutorials
 * Preparations
+  * [Install Docker](https://github.com/keguigong/hello-kubernetes/wiki/Install-Docker)
   * [Install Minikube](https://github.com/keguigong/hello-kubernetes/wiki/Install-Minikube)
   * [Install kubeadm](https://github.com/keguigong/hello-kubernetes/wiki/Install-kubeadm)
 * Kubernetes basics
